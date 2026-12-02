@@ -1,96 +1,114 @@
 <div align="center">
-<img src="./assets/profile-mountain.svg" width="100%" alt="Somkid Sodsai — Infrastructure and Systems Engineer, cyan mountain banner" />
+  <img src="./assets/profile-mountain.svg" width="100%" alt="Somkid Sodsai — Infrastructure and Systems Engineer" />
+
+  **System Administrator · Infrastructure · Automation**
+
+  I build practical tools and learn by working on real systems.
+
+  [![Portfolio](https://img.shields.io/badge/PORTFOLIO-smart--th.com-00bcd4?style=for-the-badge)](https://www.smart-th.com/)
+  [![Projects](https://img.shields.io/badge/EXPLORE-PROJECTS-164e63?style=for-the-badge)](https://www.smart-th.com/projects)
+  [![Credentials](https://img.shields.io/badge/VIEW-CREDENTIALS-164e63?style=for-the-badge)](https://www.smart-th.com/certifications)
+  [![Docs](https://img.shields.io/badge/READ-DOCS-164e63?style=for-the-badge)](https://doc.smart-th.com/)
 </div>
 
-<div align="center">
+---
 
-[**Portfolio**](https://www.smart-th.com/) · [**Projects**](https://www.smart-th.com/projects) · [**Certifications**](https://www.smart-th.com/certifications) · [**Documentation**](https://doc.smart-th.com/)
+### 👋 About me
 
-</div>
+I'm **Somkid (Smart)**, a System Administrator working with enterprise infrastructure. I support VMware, Windows Server, Linux, Oracle Solaris, databases, storage, backup and monitoring.
 
-<table>
-<tr>
-<td width="62%" valign="top">
+I enjoy troubleshooting, automating repetitive work, and creating tools and documentation that make day-to-day operations easier. I'm also learning cloud and DevOps through labs and personal projects.
 
-### About me
+### ⚙️ What I work with
 
-I am a **System Administrator** with hands-on experience supporting enterprise infrastructure across Windows Server, Linux, Oracle Solaris, VMware, databases, storage, and backup.
+**Infrastructure & systems**
 
-I enjoy building reliable systems, troubleshooting issues, automating repetitive work, and writing documentation that others can actually use.
+![VMware](https://img.shields.io/badge/VMware-vSphere-607078?style=flat-square&logo=vmware&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows-Server-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-222831?style=flat-square&logo=linux&logoColor=white)
+![Solaris](https://img.shields.io/badge/Oracle-Solaris-C74634?style=flat-square&logo=oracle&logoColor=white)
+![Oracle DB](https://img.shields.io/badge/Oracle-Database-C74634?style=flat-square&logo=oracle&logoColor=white)
+![Backup](https://img.shields.io/badge/Backup-NetBackup-2c5364?style=flat-square)
+![Monitoring](https://img.shields.io/badge/Monitoring-Checkmk-2c5364?style=flat-square)
 
-</td>
-<td width="38%" valign="top">
+**Automation & development**
 
-### My focus
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-323330?style=flat-square&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-⚙️ Infrastructure · Operations · Automation
+**Cloud & DevOps learning** · AWS · Azure · Google Cloud
 
-🛡️ Reliability · Security · Monitoring
-
-☁️ Cloud · DevOps · Platform Engineering
-
-</td>
-</tr>
-</table>
-
-### Tools & Technologies
-
-<sub>Tools I use for infrastructure work, scripting, and hands-on cloud learning.</sub>
-
-<div align="center">
-<table>
-<tr>
-<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="30" height="30" alt="Windows" title="Windows" /><br/><sub>Windows</sub></td>
-<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="30" height="30" alt="Linux" title="Linux" /><br/><sub>Linux</sub></td>
-<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width="30" height="30" alt="Ubuntu" title="Ubuntu" /><br/><sub>Ubuntu</sub></td>
-<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redhat/redhat-original.svg" width="30" height="30" alt="Red Hat" title="Red Hat" /><br/><sub>Red Hat</sub></td>
-<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="30" height="30" alt="Oracle" title="Oracle" /><br/><sub>Oracle</sub></td>
-<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="30" height="30" alt="SQL Server" title="SQL Server" /><br/><sub>SQL Server</sub></td>
-<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width="30" height="30" alt="PowerShell" title="PowerShell" /><br/><sub>PowerShell</sub></td>
-<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="30" height="30" alt="Bash" title="Bash" /><br/><sub>Bash</sub></td>
-<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="30" height="30" alt="Git" title="Git" /><br/><sub>Git</sub></td>
-<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="30" height="30" alt="Docker" title="Docker" /><br/><sub>Docker</sub></td>
-<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="30" height="30" alt="Python" title="Python" /><br/><sub>Python</sub></td>
-<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="30" height="30" alt="Azure" title="Azure" /><br/><sub>Azure</sub></td>
-<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" width="30" height="30" alt="Google Cloud" title="Google Cloud" /><br/><sub>Google Cloud</sub></td>
-</tr>
-</table>
-<sub>Also: VMware vSphere/ESXi · Solaris · IIS · enterprise storage · backup systems · AWS learning</sub>
-</div>
-
-<br/>
+### 🚀 Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="./assets/selected-work.svg" width="100%" alt="Selected Work: Cloud Portfolio Lab, IT Asset Inventory, Personal Knowledge Base" />
 
-**Selected work**
+#### 🩺 [InfraHealth](https://github.com/somkid-s5/infrahealth)
 
-- [InfraHealth](https://github.com/somkid-s5/infrahealth) — read-only Windows app for daily infrastructure health checks · [demo](https://somkid-s5.github.io/infrahealth-showcase/#demo)
-- [NYRA](https://github.com/somkid-s5/NYRA) — portable administrator toolkit in development
-- [Cloud Portfolio Lab](https://github.com/somkid-s5/Portfolio-Lab) — 20 guide-ready GCP labs; deployment verification pending
-- [IT Asset Inventory](https://github.com/somkid-s5/IT-Asset-Inventory) — inventory system for IT operations
-- [Personal Knowledge Base](https://github.com/somkid-s5/Personal-Knowledge-Base) — structured technical learning materials
+Read-only Windows app for infrastructure health rounds: servers, Active Directory, Oracle, hardware and services.
+
+<sub>Go · Svelte · Wails · SQLite</sub><br/>
+<a href="https://somkid-s5.github.io/infrahealth-showcase/#demo">Try the demo ↗</a>
 
 </td>
 <td width="50%" valign="top">
-<img src="./assets/current-focus.svg" width="100%" alt="Current Focus: automation, cloud, reliability" />
 
-**Currently working toward**
+#### 🗂️ [IT Asset Inventory](https://github.com/somkid-s5/IT-Asset-Inventory)
 
-- Improving infrastructure automation and repeatable operations
-- Developing practical cloud and DevOps skills through hands-on labs
-- Strengthening monitoring, troubleshooting, and technical documentation
+An inventory registry for hardware, VMs and databases, with vCenter discovery and role-based access.
+
+<sub>Next.js · NestJS · PostgreSQL · VMware</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧰 [NYRA](https://github.com/somkid-s5/NYRA)
+
+An offline-first sysadmin toolkit with a CLI, terminal UI, diagnostics and workflows. In active development.
+
+<sub>Rust · Ratatui · CLI · TUI</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### ☁️ [Cloud Solution Labs](https://github.com/somkid-s5/Portfolio-Lab)
+
+20 Google Cloud solution lab guides with diagrams and code. Cloud deployment verification is pending.
+
+<sub>Google Cloud · Infrastructure · Learning</sub>
 
 </td>
 </tr>
 </table>
 
+### 📚 Learning & sharing
+
+- **[Personal Knowledge Base](https://github.com/somkid-s5/Personal-Knowledge-Base)** — Thai-language learning notes across AWS, Azure, Google Cloud, security and Oracle Database.
+- **[Smart Knowledge Hub](https://doc.smart-th.com/)** — technical documentation and learning resources.
+- **[Portfolio](https://www.smart-th.com/)** — projects, experience and certifications in one place.
+
+<details>
+<summary>🎓 Certifications & training</summary>
+
+- Oracle Cloud Infrastructure 2025 Certified Foundations Associate
+- Fortinet Certified Associate and Certified Fundamentals in Cybersecurity
+- Oracle Database Administration I (1Z0-082) — individual exam passed
+- Architecting on AWS Bootcamp and GCP Advanced Cloud Solutions Architecture training
+
+[View credentials and training ↗](https://www.smart-th.com/certifications)
+
+</details>
+
+---
+
 <div align="center">
-
-**Build · Automate · Improve**
-
-<sub>Thailand 🇹🇭 · <a href="https://github.com/somkid-s5?tab=repositories">Explore all repositories ↗</a></sub>
-
+  <strong>Build · Automate · Improve</strong><br/>
+  <sub>Thailand 🇹🇭 &nbsp; · &nbsp; <a href="https://github.com/somkid-s5?tab=repositories">Browse all repositories ↗</a></sub>
 </div>
