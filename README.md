@@ -5,10 +5,7 @@
 
   I build practical tools and learn by working on real systems.
 
-  [![Portfolio](https://img.shields.io/badge/PORTFOLIO-smart--th.com-00bcd4?style=for-the-badge)](https://www.smart-th.com/)
-  [![Projects](https://img.shields.io/badge/EXPLORE-PROJECTS-164e63?style=for-the-badge)](https://www.smart-th.com/projects)
-  [![Credentials](https://img.shields.io/badge/VIEW-CREDENTIALS-164e63?style=for-the-badge)](https://www.smart-th.com/certifications)
-  [![Docs](https://img.shields.io/badge/READ-DOCS-164e63?style=for-the-badge)](https://doc.smart-th.com/)
+  [**🌐 Portfolio**](https://www.smart-th.com/) &nbsp; · &nbsp; [**🚀 Projects**](https://www.smart-th.com/projects) &nbsp; · &nbsp; [**🎓 Credentials**](https://www.smart-th.com/certifications) &nbsp; · &nbsp; [**📚 Docs**](https://doc.smart-th.com/)
 </div>
 
 ---
@@ -28,7 +25,7 @@ I enjoy troubleshooting, automating repetitive work, and creating tools and docu
 ![Linux](https://img.shields.io/badge/Linux-222831?style=flat-square&logo=linux&logoColor=white)
 ![Solaris](https://img.shields.io/badge/Oracle-Solaris-C74634?style=flat-square&logo=oracle&logoColor=white)
 ![Oracle DB](https://img.shields.io/badge/Oracle-Database-C74634?style=flat-square&logo=oracle&logoColor=white)
-![Backup](https://img.shields.io/badge/Backup-NetBackup-2c5364?style=flat-square)
+**NetBackup**
 ![Monitoring](https://img.shields.io/badge/Monitoring-Checkmk-2c5364?style=flat-square)
 
 **Automation & development**
