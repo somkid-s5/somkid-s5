@@ -2,13 +2,19 @@
 <img src="./assets/profile-mountain.svg" width="100%" alt="Somkid Sodsai — Infrastructure and Systems Engineer, cyan mountain banner" />
 </div>
 
+<div align="center">
+
+[**Portfolio**](https://www.smart-th.com/) · [**Projects**](https://www.smart-th.com/projects) · [**Certifications**](https://www.smart-th.com/certifications) · [**Documentation**](https://doc.smart-th.com/)
+
+</div>
+
 <table>
 <tr>
 <td width="62%" valign="top">
 
 ### About me
 
-I work with **enterprise infrastructure and operations**, including Windows and Linux servers, Solaris, VMware, databases, storage, and backup.
+I am a **System Administrator** with hands-on experience supporting enterprise infrastructure across Windows Server, Linux, Oracle Solaris, VMware, databases, storage, and backup.
 
 I enjoy building reliable systems, troubleshooting issues, automating repetitive work, and writing documentation that others can actually use.
 
@@ -61,6 +67,8 @@ I enjoy building reliable systems, troubleshooting issues, automating repetitive
 
 **Selected work**
 
+- [InfraHealth](https://github.com/somkid-s5/infrahealth) — read-only Windows app for daily infrastructure health checks · [demo](https://somkid-s5.github.io/infrahealth-showcase/#demo)
+- [NYRA](https://github.com/somkid-s5/NYRA) — portable administrator toolkit in development
 - [Cloud Portfolio Lab](https://github.com/somkid-s5/Portfolio-Lab) — 20 guide-ready GCP labs; deployment verification pending
 - [IT Asset Inventory](https://github.com/somkid-s5/IT-Asset-Inventory) — inventory system for IT operations
 - [Personal Knowledge Base](https://github.com/somkid-s5/Personal-Knowledge-Base) — structured technical learning materials
