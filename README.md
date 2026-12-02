@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-mountain.svg" width="100%" alt="Somkid Sodsai — Infrastructure and Systems Engineer" />
+  <img src="./assets/profile-banner.webp" width="100%" alt="Somkid Sodsai — Infrastructure and Systems Engineer" />
 
   **System Administrator · Infrastructure · Automation**
 
@@ -38,52 +38,6 @@ I enjoy troubleshooting, automating repetitive work, and creating tools and docu
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 **Cloud & DevOps learning** · AWS · Azure · Google Cloud
-
-### 🚀 Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🩺 [InfraHealth](https://github.com/somkid-s5/infrahealth)
-
-Read-only Windows app for infrastructure health rounds: servers, Active Directory, Oracle, hardware and services.
-
-<sub>Go · Svelte · Wails · SQLite</sub><br/>
-<a href="https://somkid-s5.github.io/infrahealth-showcase/#demo">Try the demo ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-#### 🗂️ [IT Asset Inventory](https://github.com/somkid-s5/IT-Asset-Inventory)
-
-An inventory registry for hardware, VMs and databases, with vCenter discovery and role-based access.
-
-<sub>Next.js · NestJS · PostgreSQL · VMware</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🧰 [NYRA](https://github.com/somkid-s5/NYRA)
-
-An offline-first sysadmin toolkit with a CLI, terminal UI, diagnostics and workflows. In active development.
-
-<sub>Rust · Ratatui · CLI · TUI</sub>
-
-</td>
-<td width="50%" valign="top">
-
-#### ☁️ [Cloud Solution Labs](https://github.com/somkid-s5/Portfolio-Lab)
-
-20 Google Cloud solution lab guides with diagrams and code. Cloud deployment verification is pending.
-
-<sub>Google Cloud · Infrastructure · Learning</sub>
-
-</td>
-</tr>
-</table>
 
 ### 📚 Learning & sharing
 
