@@ -16,28 +16,31 @@ I'm **Somkid (Smart)**, a System Administrator working with enterprise infrastru
 
 I enjoy troubleshooting, automating repetitive work, and creating tools and documentation that make day-to-day operations easier. I'm also learning cloud and DevOps through labs and personal projects.
 
-### ⚙️ What I work with
+### Tools & Technologies
 
-**Infrastructure & systems**
+<sub>Tools I use for infrastructure work, scripting, and hands-on cloud learning.</sub>
 
-![VMware](https://img.shields.io/badge/VMware-vSphere-607078?style=flat-square&logo=vmware&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows-Server-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-222831?style=flat-square&logo=linux&logoColor=white)
-![Solaris](https://img.shields.io/badge/Oracle-Solaris-C74634?style=flat-square&logo=oracle&logoColor=white)
-![Oracle DB](https://img.shields.io/badge/Oracle-Database-C74634?style=flat-square&logo=oracle&logoColor=white)
-**NetBackup**
-![Monitoring](https://img.shields.io/badge/Monitoring-Checkmk-2c5364?style=flat-square)
+<div align="center">
+<table>
+<tr>
+<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="30" height="30" alt="Windows" title="Windows" /><br/><sub>Windows</sub></td>
+<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="30" height="30" alt="Linux" title="Linux" /><br/><sub>Linux</sub></td>
+<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width="30" height="30" alt="Ubuntu" title="Ubuntu" /><br/><sub>Ubuntu</sub></td>
+<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redhat/redhat-original.svg" width="30" height="30" alt="Red Hat" title="Red Hat" /><br/><sub>Red Hat</sub></td>
+<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="30" height="30" alt="Oracle" title="Oracle" /><br/><sub>Oracle</sub></td>
+<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="30" height="30" alt="SQL Server" title="SQL Server" /><br/><sub>SQL Server</sub></td>
+<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width="30" height="30" alt="PowerShell" title="PowerShell" /><br/><sub>PowerShell</sub></td>
+<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="30" height="30" alt="Bash" title="Bash" /><br/><sub>Bash</sub></td>
+<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="30" height="30" alt="Git" title="Git" /><br/><sub>Git</sub></td>
+<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="30" height="30" alt="Docker" title="Docker" /><br/><sub>Docker</sub></td>
+<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="30" height="30" alt="Python" title="Python" /><br/><sub>Python</sub></td>
+<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="30" height="30" alt="Azure" title="Azure" /><br/><sub>Azure</sub></td>
+<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" width="30" height="30" alt="Google Cloud" title="Google Cloud" /><br/><sub>Google Cloud</sub></td>
+</tr>
+</table>
+<sub>Also: VMware vSphere/ESXi · Solaris · IIS · enterprise storage · backup systems · AWS learning</sub>
+</div>
 
-**Automation & development**
-
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-323330?style=flat-square&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-**Cloud & DevOps learning** · AWS · Azure · Google Cloud
 
 ### 📚 Learning & sharing
 
