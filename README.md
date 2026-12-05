@@ -48,7 +48,6 @@ Try my flagship projects directly in your browser (1-click demo login, safe sand
 
 - **[SysOps — IT Asset Inventory](https://demo-sysops.smart-th.com)** ([repo](https://github.com/somkid-s5/IT-Asset-Inventory)) — Next.js + NestJS + Neon Postgres with 1-Click RBAC role switcher (`ADMIN`/`EDITOR`/`VIEWER`)
 - **[Chronicle — Editorial Blog App](https://demo-blog.smart-th.com)** ([repo](https://github.com/somkid-s5/blog-app)) — Next.js 15 + Supabase with 1-Click author login & sign-up
-- **[Portfolio Admin Sandbox](https://demo-admin.smart-th.com)** ([repo](https://github.com/somkid-s5/portfolio-admin)) — Next.js 16 CMS running in a per-browser `localStorage` sandbox
 - **[KebDee — LINE Archive](https://demo-kebdee.smart-th.com)** ([repo](https://github.com/somkid-s5/LINE-Archive)) — Next.js + Cloudflare Workers + D1 SQLite chat archive & media gallery
 - **[NYRA — Ops Toolkit Simulator](https://demo-nyra.smart-th.com)** ([repo](https://github.com/somkid-s5/NYRA)) — Interactive browser simulator for the Rust CLI & Ratatui TUI (Cloudflare Workers)
 - **[Memory Sprint](https://jamgeng.smart-th.com)** ([repo](https://github.com/somkid-s5/memory-sprint)) — Interactive memory game on GitHub Pages
