@@ -34,7 +34,7 @@ I enjoy troubleshooting, automating repetitive work, and creating tools and docu
 <td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="30" height="30" alt="Git" title="Git" /><br/><sub>Git</sub></td>
 <td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="30" height="30" alt="Docker" title="Docker" /><br/><sub>Docker</sub></td>
 <td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="30" height="30" alt="Python" title="Python" /><br/><sub>Python</sub></td>
-<td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="30" height="30" alt="AWS" title="AWS" /><br/><sub>AWS</sub></td>
+<td align="center" width="7%"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="30" height="30" alt="AWS" title="AWS" /><br/><sub>AWS</sub></td>
 <td align="center" width="7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" width="30" height="30" alt="Google Cloud" title="Google Cloud" /><br/><sub>Google Cloud</sub></td>
 </tr>
 </table>
